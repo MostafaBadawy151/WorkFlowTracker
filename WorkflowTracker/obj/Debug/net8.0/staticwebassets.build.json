@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "TLQczl9BAJWZ9XKxNHz5e58WcHysxfZ7SMGoI7jcd8g=",
+  "Source": "WorkflowTracker",
+  "BasePath": "_content/WorkflowTracker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
